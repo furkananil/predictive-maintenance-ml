@@ -1,0 +1,22 @@
+{
+  "seed": 42,
+  "train_n": 8000,
+  "test_n": 2000,
+  "shared_indices": 0,
+  "train_counts": {
+    "0": 7729,
+    "1": 271
+  },
+  "test_counts": {
+    "0": 1932,
+    "1": 68
+  },
+  "split": "Stratified hold-out 80/20; training-only StratifiedKFold 5",
+  "feature_lag1_correlations": {
+    "Air temperature [K]": 0.9994169352540039,
+    "Process temperature [K]": 0.9985495645440833,
+    "Rotational speed [rpm]": 0.007666959625189199,
+    "Torque [Nm]": 0.005399350523448822,
+    "Tool wear [min]": 0.9305941444537964
+  }
+}

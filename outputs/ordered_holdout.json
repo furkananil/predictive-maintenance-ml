@@ -1,0 +1,19 @@
+{
+  "Accuracy": 0.992,
+  "Balanced_accuracy": 0.7948717948717949,
+  "Precision": 1.0,
+  "Recall": 0.5897435897435898,
+  "F1": 0.7419354838709677,
+  "AP": 0.756047512485152,
+  "ROC_AUC": 0.9685992233162044,
+  "TN": 1961,
+  "FP": 0,
+  "FN": 16,
+  "TP": 23,
+  "train_rows": "first 8000",
+  "test_rows": "last 2000",
+  "tuned": false,
+  "train_failures": 300,
+  "test_failures": 39,
+  "purpose": "Order-dependence sensitivity; not a real time-series forecast"
+}

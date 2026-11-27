@@ -1,0 +1,6 @@
+Model,Best_CV_F1,CV_Std,Candidates,Best_Params
+Logistic Regression,0.4087536929642192,0.0506525223797672,6,"{'model__C': 10.0, 'sample': 'passthrough'}"
+Knn,0.5382667208598655,0.0357530636507952,16,"{'model__n_neighbors': 3, 'model__weights': 'distance', 'sample': RandomOverSampler(random_state=42)}"
+Decision Tree,0.814029235757701,0.0588914506553663,12,"{'model__max_depth': 8, 'model__min_samples_leaf': 5, 'sample': 'passthrough'}"
+Random Forest,0.8252938545295778,0.04311636350309,8,"{'model__max_depth': None, 'model__min_samples_leaf': 1, 'sample': 'passthrough'}"
+Gradient Boosting,0.8331346329705882,0.0244295459507839,24,"{'model__learning_rate': 0.1, 'model__max_depth': 3, 'model__n_estimators': 100, 'sample': 'passthrough'}"

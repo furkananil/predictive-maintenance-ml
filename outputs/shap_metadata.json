@@ -1,0 +1,9 @@
+{
+  "explanation_model": "Random Forest",
+  "training_cv_winner": "Gradient Boosting",
+  "background_n": 100,
+  "explained_n": 1700,
+  "explainer": "PermutationExplainer on predict_proba; 5 forward/reverse permutation rounds",
+  "max_additivity_error": 2.1094237467877974e-15,
+  "note": "SHAP values describe model output contributions, not causal effects; scores are not calibrated probabilities."
+}

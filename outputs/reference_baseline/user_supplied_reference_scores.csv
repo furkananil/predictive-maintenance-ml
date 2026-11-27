@@ -1,0 +1,6 @@
+Model,Reference_CV_F1,Reference_Test_F1,Reference_provenance
+Gradient Boosting,0.835643,0.854839,User-provided task brief; not recomputed
+Random Forest,0.825294,0.854839,User-provided task brief; not recomputed
+Decision Tree,0.814029,,User-provided task brief; not recomputed
+KNN,0.538267,,User-provided task brief; not recomputed
+Logistic Regression,0.408754,,User-provided task brief; not recomputed

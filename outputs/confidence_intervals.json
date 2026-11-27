@@ -1,0 +1,8 @@
+{
+  "n_boot": 1000,
+  "F1_95_low": 0.7777548209366392,
+  "F1_95_high": 0.9180549401860877,
+  "Recall_95_low": 0.6666666666666666,
+  "Recall_95_high": 0.8788181818181818,
+  "note": "Fixed model and test records resampled; excludes new-site and retraining uncertainty."
+}

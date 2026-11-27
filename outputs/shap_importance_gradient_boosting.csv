@@ -1,0 +1,11 @@
+Feature,Mean_abs_SHAP
+Mekanik güç (W),0.03957032631499303
+Takım aşınması (dk),0.030604236238811627
+Devir (rpm),0.015641654551475526
+Tork (Nm),0.011463144342849708
+Sıcaklık farkı (K),0.010024350150464207
+İşlem sıcaklığı (K),0.008353976681222983
+Hava sıcaklığı (K),0.006776360845750565
+Product type M,0.001583046693276772
+Product type L,0.001317443782293595
+Product type H,0.0

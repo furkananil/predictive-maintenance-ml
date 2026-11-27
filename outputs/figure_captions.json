@@ -1,0 +1,116 @@
+{
+  "target_distribution.png": {
+    "caption": "The dataset contains 339 failures (3.39%) and 9,661 normal records, highlighting the class imbalance.",
+    "data": "Full source CSV; descriptive class counts only.",
+    "report_section": "Data and class balance",
+    "resolution_dpi": 300
+  },
+  "classwise_feature_distributions.png": {
+    "caption": "Density distributions compare failure and normal training records for all five measured numeric inputs.",
+    "data": "Stratified training split only; no test records used to fit or tune models.",
+    "report_section": "Exploratory analysis",
+    "resolution_dpi": 300
+  },
+  "classwise_feature_boxplots.png": {
+    "caption": "Boxplots compare medians, spread, and observed outliers by target class; outliers are displayed rather than removed.",
+    "data": "Stratified training split; raw sensor measurements.",
+    "report_section": "Exploratory analysis",
+    "resolution_dpi": 300
+  },
+  "engineered_feature_distributions.png": {
+    "caption": "Temperature difference and mechanical power distributions are compared by target class.",
+    "data": "Deterministic features computed from training partition sensor values.",
+    "report_section": "Feature engineering",
+    "resolution_dpi": 300
+  },
+  "correlation_heatmap.png": {
+    "caption": "The training-only heatmap includes both deterministic engineered features and the failure target; high correlations indicate redundancy, not causality.",
+    "data": "Training partition only.",
+    "report_section": "Exploratory analysis and feature engineering",
+    "resolution_dpi": 300
+  },
+  "training_class_balance.png": {
+    "caption": "The chart illustrates the source balancing option on the training partition; the test set remains untouched and resampling occurs within CV training folds.",
+    "data": "Training labels; descriptive illustration of the candidate sampler.",
+    "report_section": "Preprocessing",
+    "resolution_dpi": 300
+  },
+  "roc_pr_curves.png": {
+    "caption": "ROC AUC and average precision are shown for the same independent test split. The PR panel includes the 3.4% failure-prevalence baseline, making minority-class performance visible.",
+    "data": "Predicted probabilities from the five tuned models on the untouched stratified test partition.",
+    "report_section": "Model evaluation",
+    "resolution_dpi": 300
+  },
+  "model_performance_comparison.png": {
+    "caption": "Threshold-based classification metrics and ranking metrics are separated into panels to distinguish their interpretations.",
+    "data": "Model comparison table from the independent holdout.",
+    "report_section": "Model evaluation",
+    "resolution_dpi": 300
+  },
+  "cv_train_test_f1.png": {
+    "caption": "Train, mean fold-training, mean validation, and holdout F1 differences help assess generalization; this plot alone does not establish overfitting.",
+    "data": "Tuning search CV results and independent test metrics.",
+    "report_section": "Model evaluation",
+    "resolution_dpi": 300
+  },
+  "confusion_matrices.png": {
+    "caption": "Five model confusion matrices show all TN, FP, FN, and TP counts; false negatives are missed failures.",
+    "data": "Predictions at the fixed 0.5 threshold on the independent holdout.",
+    "report_section": "Model evaluation",
+    "resolution_dpi": 300
+  },
+  "feature_engineering_comparison.png": {
+    "caption": "Training-only CV results compare raw inputs, engineered inputs, and engineered inputs with oversampling; these ablations are not independently retuned.",
+    "data": "controlled_experiments.csv; five-fold CV on training partition.",
+    "report_section": "Feature engineering and experiments",
+    "resolution_dpi": 300
+  },
+  "hyperparameter_search_summary.png": {
+    "caption": "Each bar gives the best mean CV F1 among the recorded grid candidates; exact selected parameters and top candidates are saved in adjacent CSV summaries.",
+    "data": "Per-model GridSearchCV logs in search_logs/.",
+    "report_section": "Model selection",
+    "resolution_dpi": 300
+  },
+  "error_analysis.png": {
+    "caption": "False negatives (red X) are missed failures and receive emphasis; the companion CSV lists all 18 false-positive and false-negative records.",
+    "data": "CV-selected model predictions and features from the untouched test partition.",
+    "report_section": "Error analysis",
+    "resolution_dpi": 300
+  },
+  "ordered_holdout_comparison.png": {
+    "caption": "Random and ordered holdout metrics for the same fixed Random Forest settings illustrate possible row-order sensitivity; ordered holdout is not a temporal forecast.",
+    "data": "Random-holdout model_comparison.csv and ordered_holdout.json.",
+    "report_section": "Robustness and limitations",
+    "resolution_dpi": 300
+  },
+  "product_type_analysis.png": {
+    "caption": "Support and failure counts accompany per-type metrics. Low positive support (especially type H) is explicitly shown; subgroup scores should not be generalized from a few failures.",
+    "data": "product_type_metrics.csv and the independent holdout labels.",
+    "report_section": "Subgroup evaluation",
+    "resolution_dpi": 300
+  },
+  "permutation_importance_random_forest.png": {
+    "caption": "Permutation importance for Random Forest; contributions describe model behavior, not causality.",
+    "data": "Untouched test partition; SHAP uses 300 stratified rows and a 100-row training background.",
+    "report_section": "Explainability",
+    "resolution_dpi": 300
+  },
+  "permutation_importance_gradient_boosting.png": {
+    "caption": "Permutation importance for Gradient Boosting; contributions describe model behavior, not causality.",
+    "data": "Untouched test partition; SHAP uses 300 stratified rows and a 100-row training background.",
+    "report_section": "Explainability",
+    "resolution_dpi": 300
+  },
+  "shap_summary_random_forest.png": {
+    "caption": "SHAP beeswarm for Random Forest; contributions describe model behavior, not causality.",
+    "data": "Untouched test partition; SHAP uses 300 stratified rows and a 100-row training background.",
+    "report_section": "Explainability",
+    "resolution_dpi": 300
+  },
+  "shap_summary_gradient_boosting.png": {
+    "caption": "SHAP beeswarm for Gradient Boosting; contributions describe model behavior, not causality.",
+    "data": "Untouched test partition; SHAP uses 300 stratified rows and a 100-row training background.",
+    "report_section": "Explainability",
+    "resolution_dpi": 300
+  }
+}

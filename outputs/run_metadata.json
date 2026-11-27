@@ -1,0 +1,24 @@
+{
+  "python": "3.14.3",
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "imbalanced-learn": "0.14.2",
+    "shap": "0.54.1",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2"
+  },
+  "seed": 42,
+  "winner_by_training_cv": "Gradient Boosting",
+  "selection_metric": "positive-class F1",
+  "prediction_threshold": 0.5,
+  "test_used_for_selection": false,
+  "source_sha256": "dc6630cd9b1f0f853922fad78a1b6436570d3f1ec863f1dd5c4340ac56bc8a8e",
+  "rows": 10000,
+  "five_fold_cv": true,
+  "sampling_inside_cv": true,
+  "forbidden_feature_overlap": [],
+  "timestamp_utc": "2026-11-24T09:48:58.627970+00:00",
+  "xai_explanation_model": "Random Forest"
+}

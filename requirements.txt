@@ -1,0 +1,14 @@
+numpy==2.4.4
+pandas==3.0.2
+scikit-learn==1.8.0
+imbalanced-learn==0.14.2
+sklearn-compat==0.1.6
+shap==0.54.1
+matplotlib==3.11.2
+seaborn==0.13.2
+joblib==1.5.3
+threadpoolctl==3.6.0
+nbformat==5.10.4
+nbclient==0.10.4
+ipykernel==7.2.0
+jupyterlab==4.5.6
